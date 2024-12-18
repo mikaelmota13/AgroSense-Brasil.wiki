@@ -1,5 +1,7 @@
 # Diagrama de Classe
 
+### [Diagrams.io](https://drive.google.com/file/d/1aEFGZnk2C86lUkAvmquKAz8SrUwsOozH/view?usp=sharing)
+
 ![AgriSense-Brasil drawio](https://github.com/user-attachments/assets/f25964f3-3d60-4b71-9644-2dd72cbb29dd)
 
 

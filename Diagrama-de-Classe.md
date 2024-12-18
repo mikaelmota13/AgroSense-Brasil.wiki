@@ -4,8 +4,6 @@
 
 ![AgriSense-Brasil drawio](https://github.com/user-attachments/assets/f25964f3-3d60-4b71-9644-2dd72cbb29dd)
 
-
-
 ### Relação: Usuario ↔ Administrador
 * Tipo: Herança
 * Descrição:

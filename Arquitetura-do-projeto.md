@@ -5,8 +5,8 @@
 * Notificações e Alertas: Envio de notificações para os usuários com base em eventos.
 * Relatórios: Geração de relatórios e exportação em formatos como CSV e PDF.
 * Autenticação: Implementação de JWT (JSON Web Token) para autenticação e autorização.
-#Frontend (JavaScript): React.js.
-#Integrações e Persistência
+# Frontend (JavaScript): React.js.
+# Integrações e Persistência
 * Banco de Dados: PostgreSQL
 * Dados armazenados:
   * Informações dos usuários.

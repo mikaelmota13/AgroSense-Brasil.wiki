@@ -21,3 +21,6 @@
 * AWS EC2 ou Azure App Service para escalabilidade.
 ### Banco de Dados:
 * RDS (AWS) ou Cloud SQL (Google).
+
+
+![image](https://github.com/user-attachments/assets/113938e6-919b-46ae-a3a3-9b89608a1731)

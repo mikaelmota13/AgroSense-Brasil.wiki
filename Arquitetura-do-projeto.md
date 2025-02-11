@@ -24,3 +24,8 @@
 
 
 ![image](https://github.com/user-attachments/assets/113938e6-919b-46ae-a3a3-9b89608a1731)
+
+### Diagrama do Banco de Dados:
+![Diagrama - BD (1)](https://github.com/user-attachments/assets/6b800b88-cfee-424d-ae37-b77928552476)
+
+

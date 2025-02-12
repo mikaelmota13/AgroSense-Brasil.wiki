@@ -22,10 +22,11 @@
 ### Banco de Dados:
 * RDS (AWS) ou Cloud SQL (Google).
 
+### Arquitetura do projeto:
+![Pi 2](https://github.com/user-attachments/assets/a8b94cd6-f46c-4779-936c-83727d0ca8fb)
 
-![image](https://github.com/user-attachments/assets/113938e6-919b-46ae-a3a3-9b89608a1731)
 
 ### Diagrama do Banco de Dados:
-![Diagrama - BD (1)](https://github.com/user-attachments/assets/6b800b88-cfee-424d-ae37-b77928552476)
+![Diagrama - BD (2)](https://github.com/user-attachments/assets/afd30abe-33e6-4f41-95f1-f0e82c4bd255)
 
 

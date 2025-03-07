@@ -21,7 +21,7 @@
 
 
 ### Arquitetura do projeto:
-![Pi 2](https://github.com/user-attachments/assets/a8b94cd6-f46c-4779-936c-83727d0ca8fb)
+![Pi 2](https://github.com/user-attachments/assets/eaae0845-034f-4787-b1f0-3b0306846e05)
 
 ### Banco de Dados:
 * SQLite
